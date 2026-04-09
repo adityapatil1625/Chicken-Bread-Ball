@@ -38,7 +38,7 @@ export default function Locations() {
 
   return (
     <section id="locations" className="section-spacing bg-dark-bg">
-      <div className="container-custom space-y-12">
+      <div className="container-custom space-y-8 sm:space-y-12">
         {/* Section Header */}
         <div className="section-header space-y-4">
           <h2 className="font-outfit font-bold text-3xl sm:text-4xl lg:text-5xl">
@@ -50,11 +50,11 @@ export default function Locations() {
         </div>
 
         {/* Locations Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
           {locations.map((location, idx) => (
             <div
               key={idx}
-              className="group card-hover glass-dark p-6 sm:p-8 rounded-2xl space-y-4 relative overflow-hidden border border-white/8 hover:border-white/20"
+              className="group card-hover glass-dark p-5 sm:p-8 rounded-2xl space-y-4 relative overflow-hidden border border-white/8 hover:border-white/20"
             >
               {/* Status Badge */}
               <div className="absolute top-4 right-4 flex items-center gap-2">
@@ -73,7 +73,7 @@ export default function Locations() {
               </div>
 
               {/* Details Grid */}
-              <div className="grid grid-cols-2 gap-4 py-4 border-y border-white/8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 py-4 border-y border-white/8">
                 <div>
                   <p className="text-xs uppercase tracking-[0.1em] text-gray-400">Hours</p>
                   <p className="text-sm font-semibold text-white mt-1">{location.hours}</p>
@@ -98,8 +98,8 @@ export default function Locations() {
         </div>
 
         {/* Quick Info Banner */}
-        <div className="glass-dark p-6 sm:p-8 rounded-2xl border border-white/8">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+        <div className="glass-dark p-5 sm:p-8 rounded-2xl border border-white/8">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center">
             <div className="space-y-2">
               <p className="text-3xl">4</p>
               <p className="text-gray-400 text-sm">Campus Outlets</p>

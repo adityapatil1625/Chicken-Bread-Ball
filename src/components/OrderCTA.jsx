@@ -32,9 +32,9 @@ export default function OrderCTA() {
   return (
     <section id="order" className="section-spacing bg-gradient-to-b from-card-bg via-dark-bg to-dark-bg">
       <div className="container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
           {/* Left Content */}
-          <div className="space-y-8">
+          <div className="space-y-6 sm:space-y-8">
             <div className="section-header space-y-4">
               <h2 className="font-outfit font-bold text-3xl sm:text-4xl lg:text-5xl">
                 Place Your <span className="text-gradient">Order Now</span>
@@ -47,7 +47,7 @@ export default function OrderCTA() {
             {/* Quick Order Buttons */}
             <div className="space-y-3">
               <p className="text-sm uppercase tracking-[0.1em] text-gray-400">Quick Size Selection</p>
-              <div className="grid grid-cols-3 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {Object.entries(sizes).map(([key, size]) => (
                   <button
                     key={key}
@@ -66,7 +66,7 @@ export default function OrderCTA() {
             </div>
 
             {/* Info Cards */}
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="glass-dark p-4 rounded-xl border border-white/8">
                 <p className="text-xs uppercase tracking-[0.1em] text-gray-400">Order Placed</p>
                 <p className="text-2xl font-outfit font-bold text-white mt-2">50+</p>
@@ -81,11 +81,11 @@ export default function OrderCTA() {
           </div>
 
           {/* Right Form */}
-          <div className="glass-dark p-6 sm:p-8 rounded-2xl border border-white/8 space-y-6">
+          <div className="glass-dark p-5 sm:p-8 rounded-2xl border border-white/8 space-y-5 sm:space-y-6">
             <h3 className="font-outfit font-bold text-2xl">Order Details</h3>
 
             {/* Form Fields */}
-            <div className="space-y-4">
+              <div className="space-y-4">
               {/* Name */}
               <div>
                 <label className="block text-xs uppercase tracking-[0.1em] text-gray-400 mb-2">

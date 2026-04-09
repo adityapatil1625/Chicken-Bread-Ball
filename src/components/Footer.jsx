@@ -1,14 +1,14 @@
 import React from 'react';
-import logoPhoto from '../../photos/crispy-sphere.png';
-import footerPhotoA from '../../photos/Gemini_Generated_Image_634utx634utx634u.png';
-import footerPhotoB from '../../photos/Gemini_Generated_Image_8nufnb8nufnb8nuf.png';
-import footerPhotoC from '../../photos/Gemini_Generated_Image_925dyb925dyb925d.png';
+import logoPhoto from '../../photos/web/logo.jpg';
+import footerPhotoA from '../../photos/web/crunch.jpg';
+import footerPhotoB from '../../photos/web/filling.jpg';
+import footerPhotoC from '../../photos/web/dips.jpg';
 
 export default function Footer() {
   return (
     <footer className="bg-darker border-t border-white/8 py-6 sm:py-8">
       <div className="container-custom space-y-6">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
@@ -107,10 +107,10 @@ export default function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="border-t border-white/8 pt-8 space-y-4">
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-gray-400">
+        <div className="border-t border-white/8 pt-6 sm:pt-8 space-y-4">
+          <div className="flex flex-col sm:flex-row justify-between items-center gap-3 sm:gap-4 text-sm text-gray-400 text-center sm:text-left">
             <p>&copy; 2026 Chicken Bread Balls. All rights reserved.</p>
-            <div className="flex gap-4">
+            <div className="flex flex-wrap justify-center sm:justify-end gap-4">
               <a href="#" className="hover:text-white transition-smooth">Privacy</a>
               <a href="#" className="hover:text-white transition-smooth">Terms</a>
               <a href="#" className="hover:text-white transition-smooth">Contact</a>

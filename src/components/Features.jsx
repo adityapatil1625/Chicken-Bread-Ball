@@ -1,7 +1,7 @@
 import React from 'react';
-import crunchPhoto from '../../photos/Gemini_Generated_Image_634utx634utx634u.png';
-import fillingPhoto from '../../photos/Gemini_Generated_Image_8nufnb8nufnb8nuf.png';
-import dipsPhoto from '../../photos/Gemini_Generated_Image_925dyb925dyb925d.png';
+import crunchPhoto from '../../photos/web/crunch.jpg';
+import fillingPhoto from '../../photos/web/filling.jpg';
+import dipsPhoto from '../../photos/web/dips.jpg';
 
 export default function Features() {
   const features = [
@@ -32,7 +32,7 @@ export default function Features() {
     <section id="features" className="section-spacing bg-gradient-to-b from-dark-bg via-card-bg to-dark-bg">
       <div className="container-custom">
         {/* Section Title */}
-        <div className="section-header space-y-4 mb-16">
+        <div className="section-header space-y-4 mb-12 sm:mb-16">
           <h2 className="font-outfit font-bold text-3xl sm:text-4xl lg:text-5xl">
             The Signature <span className="text-gradient">Layers</span>
           </h2>
@@ -46,14 +46,14 @@ export default function Features() {
           {features.map((feature, idx) => (
             <div
               key={idx}
-              className="group card-hover glass-dark p-6 sm:p-8 rounded-2xl space-y-4 relative overflow-hidden"
+              className="group card-hover glass-dark p-5 sm:p-8 rounded-2xl space-y-4 relative overflow-hidden"
             >
               {/* Background gradient */}
               <div className={`absolute inset-0 bg-gradient-to-br ${feature.color} opacity-0 group-hover:opacity-10 transition-smooth rounded-2xl`} />
 
               {/* Content */}
               <div className="relative z-10 space-y-4">
-                <div className="h-40 rounded-xl overflow-hidden border border-white/10">
+                <div className="h-32 sm:h-40 rounded-xl overflow-hidden border border-white/10">
                   <img
                     src={feature.image}
                     alt={feature.title}
@@ -84,7 +84,7 @@ export default function Features() {
         </div>
 
         {/* Why Choose Us */}
-        <div className="mt-20 glass p-8 sm:p-12 rounded-2xl space-y-6">
+        <div className="mt-16 sm:mt-20 glass p-6 sm:p-12 rounded-2xl space-y-6">
           <h3 className="font-outfit font-bold text-2xl sm:text-3xl">
             Why Choose <span className="text-gradient">Chicken Bread Balls?</span>
           </h3>

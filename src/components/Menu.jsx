@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import menuPhoto from '../../photos/Gemini_Generated_Image_634utx634utx634u.png';
+import menuPhoto from '../../photos/web/crunch.jpg';
 
 export default function Menu() {
   const [selectedCategory, setSelectedCategory] = useState('chicken');

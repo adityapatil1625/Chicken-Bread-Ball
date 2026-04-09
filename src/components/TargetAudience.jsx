@@ -1,7 +1,7 @@
 import React from 'react';
-import crowdPhoto from '../../photos/Gemini_Generated_Image_8nufnb8nufnb8nuf.png';
-import eveningPhoto from '../../photos/Gemini_Generated_Image_uubjkwuubjkwuubj.png';
-import sharePhoto from '../../photos/Gemini_Generated_Image_925dyb925dyb925d.png';
+import crowdPhoto from '../../photos/web/filling.jpg';
+import eveningPhoto from '../../photos/web/hero.jpg';
+import sharePhoto from '../../photos/web/dips.jpg';
 
 export default function TargetAudience() {
   const testimonials = [

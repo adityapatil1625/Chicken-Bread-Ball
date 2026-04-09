@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import logoPhoto from '../../photos/crispy-sphere.png';
+import logoPhoto from '../../photos/web/logo.jpg';
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -37,8 +37,11 @@ export default function Navigation() {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden p-2"
+          className="md:hidden p-2 rounded-lg border border-white/10 bg-white/5"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={mobileMenuOpen}
+          aria-controls="mobile-navigation"
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
@@ -48,13 +51,13 @@ export default function Navigation() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-white/8 mt-3 pt-4 space-y-3 container-custom pb-4 bg-black/25 backdrop-blur-2xl">
-          <a href="#hero" className="block py-2 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Home</a>
-          <a href="#features" className="block py-2 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Features</a>
-          <a href="#menu" className="block py-2 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Menu</a>
-          <a href="#locations" className="block py-2 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Locations</a>
-          <a href="#loyalty" className="block py-2 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Rewards</a>
-          <a href="#order" className="w-full mt-4 px-4 py-3 rounded-full border border-white/10 bg-white/90 text-black font-outfit font-semibold text-sm inline-block text-center">
+        <div id="mobile-navigation" className="md:hidden border-t border-white/8 mt-3 pt-4 space-y-2 container-custom pb-4 bg-black/25 backdrop-blur-2xl">
+          <a href="#hero" className="block py-3 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Home</a>
+          <a href="#features" className="block py-3 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Features</a>
+          <a href="#menu" className="block py-3 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Menu</a>
+          <a href="#locations" className="block py-3 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Locations</a>
+          <a href="#loyalty" className="block py-3 text-sm uppercase tracking-[0.18em] text-gray-300 transition-smooth hover:text-white">Rewards</a>
+          <a href="#order" className="w-full mt-3 px-4 py-3 rounded-full border border-white/10 bg-white/90 text-black font-outfit font-semibold text-sm inline-block text-center">
             Order Now
           </a>
         </div>
